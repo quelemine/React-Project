@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #c3bebe;
+}
+
+.header {
+  background-color: darkblue;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+  font-size: 19px;
+  color: #fff;
+}
+
+.nav a {
+  padding: 36px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: orange;
+}
+
+.main {
+  width: 100%;
+}
+
+.top h2 {
+  font-size: 35px;
+  color: darkblue;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.top p {
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.container1 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+  gap: 20px;
+}
+
+.warpper {
+  width: 300px;
+  background-color: #fff;
+  padding: 20px;
+  box-shadow: 0 0 10px rgb(0, 0, 0, 2);
+  border-radius: 10px;
+}
+
+.warpper img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.warpper h3 {
+  text-align: center;
+  margin: 10px;
+  font-size: 23px;
+  color: darkblue;
+}
+
+.warpper p {
+  text-align: center;
+  font-size: 19px;
+}
+
+.button {
+  width: 35%;
+  padding: 10px;
+  background-color: darkblue;
+  color: #fff;
+  margin: 10px auto;
+  text-align: center;
+  border-radius: 5px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: orange;
+}
+
+/* .footer {
+  width: 100%;
+} */
+
+.container {
+  display: flex;
+  justify-content: space-evenly;
+  background-color: darkblue;
+  color: #fff;
+  padding: 40px;
+  font-size: 20px;
+}
+
+.containerInfo {
+  width: 200px;
+}
+
+@media screen and (max-width: 600px) {
+  body {
+    background-color: lightblue;
+  }
+
+  .header {
+    flex-direction: column;
+  }
+
+  .nav a:hover {
+    padding: 5px;
+  }
+
+  .container1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .warpper {
+    width: 160px;
+  }
+
+  .button {
+    width: 50%;
+    margin: 10px auto;
+  }
+
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 20px
+  }
+
+  .container {
+    margin: 40px;
+    border-radius: 5px;
+  }
+
+  .containerInfo {
+    width: auto;
+    height: 85px;
+    margin: 10px;
+  }
+}
